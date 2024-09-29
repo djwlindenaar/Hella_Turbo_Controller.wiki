@@ -1,7 +1,7 @@
 # Basic interface
 The CAN bus interface runs at 500kHz. 
 
-Command Messages are sent to CID 0x3F0, 0x4EA. 
+Command Messages are sent to CID 0x3F0, 0x660, 0x4EA. 
 
 The Actuator sends Messages on CID 0x3E8, 0x3E9, 0x3EA, 0x3EB, 0x4EB
 
