@@ -22,6 +22,8 @@ Command messages are always sent to CID 0x3F0 and always contain 8 bytes. Smalle
 |57 `aa` 02 `dd` 00 00 00 00|AND data `dd` to `aa`th Memory target||
 |77 `A0` `A1` `dd` `B0` `B1` `cc` 00|Write data `dd` to `0xA0A1` and `cc` to `0xB0B1` (00:00) is ignored|
 
+Command messages sent to CID 0x4FA are for steering position of actuator
 
-
-
+| Message (Hexadecimals)           | Description   | Comment  |
+| -------------------------------- | ------------- | -------- |
+|`aa` `bb` 00 00 00 00 00 00| `aa` rough position `bb` precise position|  adress 0x4FA  |
