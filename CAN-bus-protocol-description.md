@@ -6,7 +6,7 @@ Command Messages are sent to CID 0x3F0, 0x660, 0x4EA.
 The Actuator sends Messages on CID 0x3E8, 0x3E9, 0x3EA, 0x3EB, 0x4EB
 
 # Command Messages
-Command messages are always sent to CID 0x3F0 and always contain 8 bytes. Smaller messages are ignored!
+Command messages are sent to CID 0x3F0 or 0x660 and always contain 8 bytes. Smaller messages are ignored!
 
 | Message (Hexadecimals)           | Description   | Comment  |
 | -------------------------------- | ------------- | -------- |
